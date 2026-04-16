@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Museum Management System</title>
+    <!-- Use Poppins for a premium, clean look -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Sidebar container inside SPA shell -->
+        <div id="sidebar-container"></div>
+        
+        <main id="main-layout">
+            <!-- Header container inside SPA shell -->
+            <div id="header-container"></div>
+            
+            <!-- Dynamic page content will be injected here -->
+            <div id="page-content">
+                <div class="loading-state">Loading dashboard...</div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Application Script Engine -->
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

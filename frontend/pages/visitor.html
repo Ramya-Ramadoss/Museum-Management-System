@@ -1,0 +1,33 @@
+<div class="page-title">Visitor</div>
+
+<div class="module-section">
+    <h2>Record Visitor</h2>
+    <form id="visitor-form">
+
+        <div class="form-group">
+            <label>Visitor ID</label>
+            <input type="number" name="Visitor_ID" class="form-control" placeholder="Enter Visitor ID" required>
+        </div>
+        <div class="form-group">
+            <label>Name</label>
+            <input type="text" name="Name" class="form-control" placeholder="Enter visitor name" >
+        </div>
+        <div class="form-group">
+            <label>Membership Type</label>
+            <select name="Membership_Type" class="form-control" >
+                <option value="">Select membership</option>
+                <option value="Basic">Basic</option><option value="Premium">Premium</option>
+            </select>
+        </div>
+        <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Save Visitor</button>
+        </div>
+    </form>
+</div>
+
+<div class="module-section">
+    <h2>Visitor Directory</h2>
+    <div id="visitor-table-container">
+        <p>Available pending backend connection for specific table schema.</p>
+    </div>
+</div>

@@ -1,0 +1,33 @@
+<div class="page-title">Artifact</div>
+
+<div class="module-section">
+    <h2>Record Artifact</h2>
+    <form id="artifact-form">
+
+        <div class="form-group">
+            <label>Artifact ID</label>
+            <input type="number" name="Artifact_ID" class="form-control" placeholder="Enter Artifact ID" required>
+        </div>
+        <div class="form-group">
+            <label>Artifact Name</label>
+            <input type="text" name="Artifact_Name" class="form-control" placeholder="Enter artifact name" >
+        </div>
+        <div class="form-group">
+            <label>Category</label>
+            <select name="Category" class="form-control" >
+                <option value="">Select category</option>
+                <option value="Painting">Painting</option><option value="Sculpture">Sculpture</option><option value="Weapon">Weapon</option><option value="Textile">Textile</option>
+            </select>
+        </div>
+        <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Save Artifact</button>
+        </div>
+    </form>
+</div>
+
+<div class="module-section">
+    <h2>Artifact Directory</h2>
+    <div id="artifact-table-container">
+        <p>Available pending backend connection for specific table schema.</p>
+    </div>
+</div>

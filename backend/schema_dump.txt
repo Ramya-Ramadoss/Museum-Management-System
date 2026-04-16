@@ -1,0 +1,48 @@
+
+TABLE: Museum
+- Museum_ID : int
+- Museum_Name : varchar(100)
+- Street : varchar(100)
+- City : varchar(50)
+- State : varchar(50)
+- Country : varchar(50)
+- Pincode : varchar(10)
+- Email : varchar(100)
+- Established_Year : int
+- Opening_Hours : varchar(50)
+- Entry_Fee : int
+
+TABLE: Artifact
+- Artifact_ID : int
+- Artifact_Name : varchar(100)
+- Category : varchar(50)
+- Country : varchar(50)
+- Civilization : varchar(50)
+- Century : varchar(50)
+- Height : float
+- Width : float
+- Weight : float
+- Museum_ID : int
+- Department_ID : int
+- Curator_ID : int
+
+TABLE: Visitor
+- Visitor_ID : int
+- Name : varchar(100)
+- Gender : varchar(10)
+- DOB : date
+- Country : varchar(50)
+- Membership_Type : varchar(50)
+- Email : varchar(100)
+
+TABLE: Employee
+- Emp_ID : int
+- First_Name : varchar(50)
+- Middle_Name : varchar(50)
+- Last_Name : varchar(50)
+- Designation : varchar(50)
+- Gender : varchar(10)
+- Email : varchar(100)
+- Salary : int
+- Date_of_Joining : date
+- Department_ID : int
