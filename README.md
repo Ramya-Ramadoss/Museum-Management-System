@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:00C9FF,50:92FE9D,100:00C9FF&text=MUSEUM%20MANAGEMENT&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=40"/>
+</p>
+
 # MUSEUM MANAGEMENT SYSTEM
 
 A complete Full-Stack Museum Management System built for organizing and streamlining museum operations including artifacts, exhibits, employees, and visitors. 
